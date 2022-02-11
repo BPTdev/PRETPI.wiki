@@ -18,15 +18,6 @@
  Visual Studio Code isn't a real IDE. Instead it's just a simple text editor with alot of plugins.
  The app hasn't any web server support. Instead I have to create one with another service.
 
- ## **Framework**
- I could use only stock php but I want to improve my experience in other languages. So I want to use a framework for my project.
-
- ### **Laravel**
-Laravel is my first choice. It is a complete framework that support many things like data migration, routes, and a complete support for SQL requests. The developers of Laravel use a Docker package named "Sail" to develope with Laravel. 
-
-### **Symfony**
-Symfony is a framework like Laravel. It can do almost everything Laravel can. The framework is for advenced developer. I don't think I'm an advenced developer but I can learn Symfony. Difficulty isn't a real obstacle, with enough motivation I can do everything I want. 
-
 ### **CodeLobster** 
 CodeLobster is an IDE that have quite a lot of functions implemented by default.
 It has a debugging panel, a panel to create a project with a framework directly in app. 
@@ -36,6 +27,17 @@ Atom isn't a real IDE but it has some great functionalities like one to type in 
 
 ### **Sublime Text 3**
 Sublime Text 3 isn't a real IDE. It's just another text editor.
+
+ ## **Framework**
+ I could use only stock php but I want to improve my experience in other languages. So I want to use a framework for my project.
+
+ ### **Laravel**
+Laravel is my first choice. It is a complete framework that support many things like data migration, routes, and a complete support for SQL requests. The developers of Laravel use a Docker package named "Sail" to develope with Laravel. 
+
+### **Symfony**
+Symfony is a framework like Laravel. It can do almost everything Laravel can. The framework is for advenced developer. I don't think I'm an advenced developer but I can learn Symfony. Difficulty isn't a real obstacle, with enough motivation I can do everything I want. 
+
+
 
 ## Conclusion
 To discuss with the project master.
