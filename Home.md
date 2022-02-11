@@ -38,5 +38,7 @@ Atom isn't a real IDE but it has some great functionalities like one to type in 
 Sublime Text 3 isn't a real IDE. It's just another text editor.
 
 ## Conclusion
+To discuss with the project master.
 
+### Compa
 ## ***TBD***
