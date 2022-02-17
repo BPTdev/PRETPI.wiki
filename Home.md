@@ -43,4 +43,5 @@ Symfony is a framework like Laravel. It can do almost everything Laravel can. Th
 To discuss with the project master.
 
 ### Compa
-## ***TBD***
+## UML 
+!["UML"](img/UML-Schema.png "Infra Schema")
